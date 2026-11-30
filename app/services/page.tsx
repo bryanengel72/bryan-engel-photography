@@ -5,7 +5,7 @@ import { breadcrumbLd } from "@/lib/breadcrumb";
 import Reveal from "@/components/Reveal";
 
 export const metadata: Metadata = {
-  title: "Services & Pricing",
+  title: `${site.location.city} Fitness Photography Pricing`,
   description: `Fitness photography services from ${site.name}: editorial athlete portraits, physique sessions, and brand content for bodybuilding, bikini, figure, and men's physique athletes in ${site.location.city}.`,
   alternates: { canonical: "/services" },
 };

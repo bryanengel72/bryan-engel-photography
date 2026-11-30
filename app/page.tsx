@@ -65,19 +65,21 @@ export default function Home() {
         <div className="absolute inset-0 bg-gradient-to-r from-ink/90 via-ink/55 to-ink/15" />
 
         <div className="relative mx-auto w-full max-w-7xl px-6 pt-24 lg:px-10">
-          <p
-            className="eyebrow animate-hero-in mb-5"
-            style={{ animationDelay: "0ms" }}
-          >
-            {site.location.city} · {site.location.regionFull}
-          </p>
-          <h1
-            className="font-display animate-hero-in max-w-2xl text-6xl text-bone drop-shadow-[0_4px_18px_rgba(0,0,0,0.55)] sm:text-7xl lg:text-8xl"
-            style={{ letterSpacing: "-0.02em", animationDelay: "80ms" }}
-          >
-            Built for the athletes
-            <br />
-            <span className="text-amber">who step on stage.</span>
+          <h1>
+            <span
+              className="eyebrow animate-hero-in mb-5 block"
+              style={{ animationDelay: "0ms" }}
+            >
+              {site.location.city} Fitness &amp; Physique Photographer
+            </span>
+            <span
+              className="font-display animate-hero-in block max-w-2xl text-6xl text-bone drop-shadow-[0_4px_18px_rgba(0,0,0,0.55)] sm:text-7xl lg:text-8xl"
+              style={{ letterSpacing: "-0.02em", animationDelay: "80ms" }}
+            >
+              Built for the athletes
+              <br />
+              <span className="text-amber">who step on stage.</span>
+            </span>
           </h1>
           <p
             className="animate-hero-in mt-6 max-w-xl text-lg leading-relaxed text-bone/80"

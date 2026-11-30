@@ -5,7 +5,7 @@ import ContactForm from "@/components/ContactForm";
 import Reveal from "@/components/Reveal";
 
 export const metadata: Metadata = {
-  title: "Contact",
+  title: `Book a ${site.location.city} Fitness Photo Shoot`,
   description: `Book a fitness or competition photography shoot with ${site.name} in ${site.location.city}. Tell me your division and show date and let's plan it.`,
   alternates: { canonical: "/contact" },
 };
@@ -39,7 +39,7 @@ export default function ContactPage() {
               <p className="text-muted">
                 Call/text{" "}
                 <a href={`tel:${site.contact.phone}`} className="text-amber hover:underline">
-                  {site.contact.phone}
+                  {site.contact.phoneDisplay}
                 </a>
               </p>
             )}

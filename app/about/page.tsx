@@ -6,7 +6,7 @@ import Reveal from "@/components/Reveal";
 import FadeImage from "@/components/FadeImage";
 
 export const metadata: Metadata = {
-  title: "About",
+  title: `About Your ${site.location.city} Fitness Photographer`,
   description: `Meet ${site.name} — a ${site.location.city} fitness and physique photographer specializing in competition and stage athletes.`,
   alternates: { canonical: "/about" },
 };

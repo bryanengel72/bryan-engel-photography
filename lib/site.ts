@@ -9,7 +9,7 @@ export const site = {
 
   // The single sentence used in search results & social previews.
   description:
-    "Stage-ready fitness and physique photography for bodybuilding, bikini, figure, and men's physique competitors. Bryan Engel Photography captures the conditioning, power, and artistry of athletes who step on stage.",
+    "Stage-ready fitness and physique photography in San Diego for bodybuilding, bikini, figure, and men's physique competitors. Bryan Engel Photography captures the conditioning, power, and artistry of athletes who step on stage.",
 
   // Shorter version for <meta name="description"> — Google truncates around
   // 155-160 characters, so this is used for SERP/meta tags while the longer
@@ -31,18 +31,22 @@ export const site = {
     // Areas you serve, used in copy + structured data.
     serviceAreas: [
       "San Diego",
-      "Chula Vista",
-      "La Jolla",
       "Carlsbad",
-      "Escondido",
+      "La Jolla",
+      "Encinitas",
+      "Chula Vista",
       "Oceanside",
+      "Escondido",
+      "Vista",
+      "San Marcos",
     ],
   },
 
   // ⬇️  Contact details — these appear on the site and in structured data.
   contact: {
     email: "thebryanengel@gmail.com",
-    phone: "", // e.g. "+1-816-555-0100" (leave "" to hide)
+    phone: "+1-858-260-9949", // used for tel: links + structured data (leave "" to hide)
+    phoneDisplay: "(858) 260-9949", // how the number is shown on the page
   },
 
   // ⬇️  Online booking link (Cal.com). "Book" buttons point here. Leave "" to

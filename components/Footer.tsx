@@ -42,7 +42,7 @@ export default function Footer() {
               {site.contact.phone && (
                 <li>
                   <a href={`tel:${site.contact.phone}`} className="transition-colors hover:text-bone">
-                    {site.contact.phone}
+                    {site.contact.phoneDisplay}
                   </a>
                 </li>
               )}
