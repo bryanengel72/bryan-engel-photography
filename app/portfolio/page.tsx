@@ -6,8 +6,8 @@ import Gallery from "@/components/Gallery";
 import Reveal from "@/components/Reveal";
 
 export const metadata: Metadata = {
-  title: "Portfolio",
-  description: `Fitness and physique photography portfolio by ${site.name} — bodybuilding, bikini, figure, and men's physique competitors photographed on stage, on location, and in studio.`,
+  title: `${site.location.city} Fitness Photography Portfolio`,
+  description: `Fitness and physique photography portfolio by ${site.name} — bodybuilding, bikini, figure, and men's physique competitors photographed in ${site.location.city}, on location and in studio.`,
   alternates: { canonical: "/portfolio" },
 };
 

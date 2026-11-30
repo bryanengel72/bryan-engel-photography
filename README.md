@@ -18,7 +18,7 @@ wordmark shows in its place.
 
 ### 3. Edit your details
 Open `lib/site.ts` and update:
-- **Location** (currently set to Kansas City, MO — change to your real service area)
+- **Location** (currently set to San Diego, CA, with North County service areas)
 - **Email & phone**
 - **Social links** (Instagram, etc.)
 - **Domain URL** (once you have one — used for SEO)
